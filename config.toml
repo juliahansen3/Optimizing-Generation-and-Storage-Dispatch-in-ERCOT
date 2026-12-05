@@ -56,3 +56,13 @@ avg_loss_factor   = 0.020439
 avg_distance_km   = 381.6
 p_ref             = 22.8306   # $/MWh
 alpha             = 0.001223  # $/MWh per km
+
+
+# ---- Battery storage --------------------------------------------------------
+# s[k,t] = s[k,t-1] + eta * charge[k,t] - discharge[k,t]
+# eta is applied on the charging side, so it is the round-trip efficiency.
+#   eta = 0.83  ERCOT-wide average battery efficiency measured from real 2025 operations
+# Battery power (MW) and energy (MWh) limits come from
+# Data Processing/Data/cleaned_data/energy_storage_2025_08_04.csv
+[storage]
+eta = 0.83
