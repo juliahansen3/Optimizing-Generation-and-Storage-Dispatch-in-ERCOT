@@ -18,7 +18,7 @@ from pathlib import Path
 
 import pandas as pd
 
-DATA_DIR = Path(__file__).resolve().parent.parent / "data"
+DATA_DIR = Path(__file__).resolve().parent.parent / "Data"
 START, END = pd.Timestamp("2025-08-04"), pd.Timestamp("2025-08-10")
 FUELS = ["Biomass", "Coal", "Gas", "Gas-CC", "Hydro", "Nuclear", "Other", "Solar", "Wind", "WSL"]
 

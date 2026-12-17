@@ -19,7 +19,7 @@ from pathlib import Path
 
 import pandas as pd
 
-DATA_DIR = Path(__file__).resolve().parent.parent / "data"
+DATA_DIR = Path(__file__).resolve().parent.parent / "Data"
 FIRST, LAST = pd.Timestamp("2025-08-04 01:00"), pd.Timestamp("2025-08-11 00:00")
 
 

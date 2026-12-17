@@ -20,7 +20,7 @@ GAS = {**dict.fromkeys(["CA", "CT", "CS"], "Natural Gas - Combined Cycle"),
        **dict.fromkeys(["GT", "IC", "ST"], "Natural Gas - Non-Combined Cycle")}
 FUEL_CODE = {"Natural Gas - Combined Cycle": "NGCC", "Natural Gas - Non-Combined Cycle": "NGCT",
              "Coal": "COAL", "Nuclear": "NUC", "Wind": "WIND", "Solar": "SOLAR", "Hydro": "HYDRO"}
-DATA_DIR = Path(__file__).resolve().parent.parent / "data"
+DATA_DIR = Path(__file__).resolve().parent.parent / "Data"
 
 
 def read_eia(path, columns):
